@@ -8,11 +8,3 @@
 
 ---
 
-### 📊 GitHub Stats
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=codewhisperer-rs&show_icons=true&hide_title=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codewhisperer-rs&layout=compact" />
-</p>
-
-### 🔥 Streak
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME" />
